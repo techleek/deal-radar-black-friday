@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:10:39.304349+00:00",
+  "generated_at": "2026-12-08T01:15:33.315268+00:00",
   "missions": [
     {
       "id": 1,
@@ -925,7 +925,7 @@
           "amazon_query": "Dyson+V8+Cordless+Vacuum",
           "msrp": 399.99,
           "avg_90d_price": 0.0,
-          "current_price": 299.99,
+          "current_price": 212.96,
           "clip_coupon_amount": 0.0,
           "strike_price": 299.0,
           "all_time_low": 299.0,
@@ -947,15 +947,15 @@
             299.99,
             270.0,
             349.0,
-            299.99
+            212.96
           ],
           "scout_notes": "The V8 powerhead IS the Car+Boat handheld unit\u2014detaching the wand takes 1 click, and you get the full floor Motorbar head & wall dock for $69 more.",
-          "effective_price": 299.99,
-          "unit_effective_price": 7.5,
-          "discount_pct_off_msrp": 25,
-          "deal_grade_code": "WAIT",
-          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
-          "is_below_strike": false,
+          "effective_price": 212.96,
+          "unit_effective_price": 5.32,
+          "discount_pct_off_msrp": 47,
+          "deal_grade_code": "ATL",
+          "deal_grade_label": "\ud83d\udd25 ALL-TIME LOW ZONE (-47%)",
+          "is_below_strike": true,
           "amazon_url": "https://www.amazon.com/dp/B09YS9N7H2?psc=1",
           "product_url": "https://www.amazon.com/dp/B09YS9N7H2?psc=1",
           "site_name": "Amazon",
@@ -2350,7 +2350,18 @@
       ]
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "id": 1,
+      "option_id": 9,
+      "option_title": "Dyson V8 Cyclone Cordless Vacuum (1-Click Detachable Handheld + Full Floor Wand)",
+      "effective_price": 212.96,
+      "strike_price": 299.0,
+      "channel": "local_inbox",
+      "status": "logged_locally",
+      "created_at": "2026-12-08T01:15:32.151865+00:00"
+    }
+  ],
   "image_map": {
     "1": "images/products/spatula_mercer.jpg",
     "spatula_mercer": "images/products/spatula_mercer.jpg",
