@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:57:13.179600+00:00",
+  "generated_at": "2026-12-10T12:57:51.916711+00:00",
   "missions": [
     {
       "id": 1,
@@ -549,7 +549,7 @@
           "amazon_query": "DeWalt+DCD805D2+OR+DCD798D1+20V+MAX+Brushless+Hammer+Drill+Kit",
           "msrp": 249.0,
           "avg_90d_price": 0.0,
-          "current_price": 199.0,
+          "current_price": 288.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 149.0,
           "all_time_low": 0.0,
@@ -572,14 +572,14 @@
             289.0,
             199.0,
             289.0,
-            199.0
+            288.99
           ],
           "scout_notes": "During Black Friday Week, getting a brand-new brushless XR 1/2\" hammer drill + 2 batteries + charger costs the same as batteries alone! Add a $16 adapter for old 18V tools.",
-          "effective_price": 199.0,
-          "unit_effective_price": 199.0,
-          "discount_pct_off_msrp": 20,
-          "deal_grade_code": "WAIT",
-          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
+          "effective_price": 288.99,
+          "unit_effective_price": 288.99,
+          "discount_pct_off_msrp": -16,
+          "deal_grade_code": "TRAP",
+          "deal_grade_label": "\u26a0\ufe0f SCALPER / TRAP \u2014 DO NOT BUY",
           "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B09YXSNV98?psc=1",
           "product_url": "https://www.amazon.com/dp/B09YXSNV98?psc=1",
@@ -925,7 +925,7 @@
           "amazon_query": "Dyson+V8+Cordless+Vacuum",
           "msrp": 399.99,
           "avg_90d_price": 0.0,
-          "current_price": 299.99,
+          "current_price": 379.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 299.0,
           "all_time_low": 299.0,
@@ -947,12 +947,12 @@
             299.99,
             270.0,
             349.0,
-            299.99
+            379.99
           ],
           "scout_notes": "The V8 powerhead IS the Car+Boat handheld unit\u2014detaching the wand takes 1 click, and you get the full floor Motorbar head & wall dock for $69 more.",
-          "effective_price": 299.99,
-          "unit_effective_price": 7.5,
-          "discount_pct_off_msrp": 25,
+          "effective_price": 379.99,
+          "unit_effective_price": 9.5,
+          "discount_pct_off_msrp": 5,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
@@ -1692,7 +1692,7 @@
           "amazon_query": "Glad+ForceFlexPlus+13+Gallon+110+Count",
           "msrp": 20.85,
           "avg_90d_price": 0.0,
-          "current_price": 15.83,
+          "current_price": 18.5,
           "clip_coupon_amount": 0.0,
           "strike_price": 14.5,
           "all_time_low": 0.0,
@@ -1711,15 +1711,15 @@
             19.97,
             18.5,
             28.99,
-            13.46
+            15.72
           ],
           "scout_notes": "5th item in the box\u2014locks in the full 15% Subscribe & Save discount across all items.",
-          "effective_price": 13.46,
-          "unit_effective_price": 0.12,
-          "discount_pct_off_msrp": 35,
-          "deal_grade_code": "STRIKE",
-          "deal_grade_label": "\u2705 AT STRIKE TARGET (-35%)",
-          "is_below_strike": true,
+          "effective_price": 15.72,
+          "unit_effective_price": 0.14,
+          "discount_pct_off_msrp": 25,
+          "deal_grade_code": "WAIT",
+          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
+          "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B00ASBOT2Q?psc=1",
           "product_url": "https://www.amazon.com/dp/B00ASBOT2Q?psc=1",
           "site_name": "Amazon",
@@ -2350,18 +2350,7 @@
       ]
     }
   ],
-  "alerts": [
-    {
-      "id": 1,
-      "option_id": 16,
-      "option_title": "Glad ForceFlexPlus 13-Gallon Tall Kitchen Drawstring Trash Bags (110 Count)",
-      "effective_price": 13.46,
-      "strike_price": 14.5,
-      "channel": "local_inbox",
-      "status": "logged_locally",
-      "created_at": "2026-12-09T19:57:13.066631+00:00"
-    }
-  ],
+  "alerts": [],
   "image_map": {
     "1": "images/products/spatula_mercer.jpg",
     "spatula_mercer": "images/products/spatula_mercer.jpg",
