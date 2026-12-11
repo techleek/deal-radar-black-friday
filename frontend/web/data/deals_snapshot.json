@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:57:51.916711+00:00",
+  "generated_at": "2026-12-11T08:53:20.274933+00:00",
   "missions": [
     {
       "id": 1,
@@ -549,7 +549,7 @@
           "amazon_query": "DeWalt+DCD805D2+OR+DCD798D1+20V+MAX+Brushless+Hammer+Drill+Kit",
           "msrp": 249.0,
           "avg_90d_price": 0.0,
-          "current_price": 288.99,
+          "current_price": 199.0,
           "clip_coupon_amount": 0.0,
           "strike_price": 149.0,
           "all_time_low": 0.0,
@@ -572,14 +572,14 @@
             289.0,
             199.0,
             289.0,
-            288.99
+            199.0
           ],
           "scout_notes": "During Black Friday Week, getting a brand-new brushless XR 1/2\" hammer drill + 2 batteries + charger costs the same as batteries alone! Add a $16 adapter for old 18V tools.",
-          "effective_price": 288.99,
-          "unit_effective_price": 288.99,
-          "discount_pct_off_msrp": -16,
-          "deal_grade_code": "TRAP",
-          "deal_grade_label": "\u26a0\ufe0f SCALPER / TRAP \u2014 DO NOT BUY",
+          "effective_price": 199.0,
+          "unit_effective_price": 199.0,
+          "discount_pct_off_msrp": 20,
+          "deal_grade_code": "WAIT",
+          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B09YXSNV98?psc=1",
           "product_url": "https://www.amazon.com/dp/B09YXSNV98?psc=1",
@@ -925,7 +925,7 @@
           "amazon_query": "Dyson+V8+Cordless+Vacuum",
           "msrp": 399.99,
           "avg_90d_price": 0.0,
-          "current_price": 379.99,
+          "current_price": 299.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 299.0,
           "all_time_low": 299.0,
@@ -947,12 +947,12 @@
             299.99,
             270.0,
             349.0,
-            379.99
+            299.99
           ],
           "scout_notes": "The V8 powerhead IS the Car+Boat handheld unit\u2014detaching the wand takes 1 click, and you get the full floor Motorbar head & wall dock for $69 more.",
-          "effective_price": 379.99,
-          "unit_effective_price": 9.5,
-          "discount_pct_off_msrp": 5,
+          "effective_price": 299.99,
+          "unit_effective_price": 7.5,
+          "discount_pct_off_msrp": 25,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
