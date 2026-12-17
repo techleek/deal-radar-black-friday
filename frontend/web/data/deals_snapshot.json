@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T23:45:25.017468+00:00",
+  "generated_at": "2026-12-17T04:38:38.391489+00:00",
   "missions": [
     {
       "id": 1,
@@ -1548,7 +1548,7 @@
           "amazon_query": "Cascade+Platinum+Plus+ActionPacs+81+Count",
           "msrp": 39.62,
           "avg_90d_price": 0.0,
-          "current_price": 39.99,
+          "current_price": 34.44,
           "clip_coupon_amount": 0.0,
           "strike_price": 18.0,
           "all_time_low": 0.0,
@@ -1573,12 +1573,12 @@
             29.42,
             22.98,
             27.78,
-            33.99
+            29.27
           ],
           "scout_notes": "Pushes your P&G subtotal over $100 when paired with Metamucil, Bounty, and Charmin!",
-          "effective_price": 33.99,
-          "unit_effective_price": 0.42,
-          "discount_pct_off_msrp": 14,
+          "effective_price": 29.27,
+          "unit_effective_price": 0.36,
+          "discount_pct_off_msrp": 26,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
