@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T11:29:26.250273+00:00",
+  "generated_at": "2026-12-19T16:31:12.077503+00:00",
   "missions": [
     {
       "id": 1,
@@ -1153,7 +1153,7 @@
           "amazon_query": "Metamucil+Fiber+Collagen+Rejuvenation+Blend",
           "msrp": 48.83,
           "avg_90d_price": 0.0,
-          "current_price": 45.64,
+          "current_price": 48.83,
           "clip_coupon_amount": 0.0,
           "strike_price": 19.5,
           "all_time_low": 0.0,
@@ -1167,12 +1167,12 @@
           "price_history": [
             30.48,
             32.99,
-            38.79
+            41.51
           ],
           "scout_notes": "Clip the $5 first-delivery coupon + 15% S&S to drop net cost to $17.94 ($0.34/serving). Qualifies for P&G Spend $100 Get $25 credit.",
-          "effective_price": 38.79,
-          "unit_effective_price": 0.75,
-          "discount_pct_off_msrp": 21,
+          "effective_price": 41.51,
+          "unit_effective_price": 0.8,
+          "discount_pct_off_msrp": 15,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
@@ -2359,7 +2359,7 @@
       "strike_price": 19.5,
       "channel": "local_inbox",
       "status": "logged_locally",
-      "created_at": "2026-12-19T11:29:26.194814+00:00"
+      "created_at": "2026-12-19T16:31:12.064690+00:00"
     }
   ],
   "image_map": {
