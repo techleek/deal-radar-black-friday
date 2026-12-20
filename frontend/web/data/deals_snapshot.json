@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T20:52:48.893859+00:00",
+  "generated_at": "2026-12-20T03:39:01.904039+00:00",
   "missions": [
     {
       "id": 1,
@@ -2359,7 +2359,7 @@
       "strike_price": 19.5,
       "channel": "local_inbox",
       "status": "logged_locally",
-      "created_at": "2026-12-19T20:52:48.885361+00:00"
+      "created_at": "2026-12-20T03:39:01.844590+00:00"
     },
     {
       "id": 1,
@@ -2369,7 +2369,7 @@
       "strike_price": 14.5,
       "channel": "local_inbox",
       "status": "logged_locally",
-      "created_at": "2026-12-19T20:52:41.264650+00:00"
+      "created_at": "2026-12-20T03:38:54.087159+00:00"
     }
   ],
   "image_map": {
