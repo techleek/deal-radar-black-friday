@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T00:02:32.957449+00:00",
+  "generated_at": "2026-12-22T13:28:46.405664+00:00",
   "missions": [
     {
       "id": 1,
@@ -213,7 +213,7 @@
           "amazon_query": "304+stainless+steel+rice+washing+bowl+strainer+colander+basin+set",
           "msrp": 21.98,
           "avg_90d_price": 0.0,
-          "current_price": 33.99,
+          "current_price": 21.98,
           "clip_coupon_amount": 0.0,
           "strike_price": 18.0,
           "all_time_low": 0.0,
@@ -225,14 +225,14 @@
           "unit_name": "piece",
           "unit_quantity": 2.0,
           "price_history": [
-            33.99
+            21.98
           ],
           "scout_notes": "Laser-drilled 1.5mm side-drain perforations retain short/medium grain rice while draining starchy water rapidly; dishwasher safe without rusting.",
-          "effective_price": 33.99,
-          "unit_effective_price": 17.0,
-          "discount_pct_off_msrp": -55,
-          "deal_grade_code": "TRAP",
-          "deal_grade_label": "\u26a0\ufe0f SCALPER / TRAP \u2014 DO NOT BUY",
+          "effective_price": 21.98,
+          "unit_effective_price": 10.99,
+          "discount_pct_off_msrp": 0,
+          "deal_grade_code": "WAIT",
+          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B0H4QL9G8M?psc=1",
           "product_url": "https://www.amazon.com/dp/B0H4QL9G8M?psc=1",
@@ -1362,7 +1362,7 @@
           "msrp": 58.99,
           "avg_90d_price": 0.0,
           "current_price": 43.49,
-          "clip_coupon_amount": 0.0,
+          "clip_coupon_amount": 2.5,
           "strike_price": 28.0,
           "all_time_low": 0.0,
           "sns_eligible": true,
@@ -1374,12 +1374,12 @@
           "unit_quantity": 16.0,
           "price_history": [
             35.99,
-            36.97
+            34.47
           ],
           "scout_notes": "Counts $36.49 toward the $100 P&G threshold before coupon/S&S deductions.",
-          "effective_price": 36.97,
-          "unit_effective_price": 2.31,
-          "discount_pct_off_msrp": 37,
+          "effective_price": 34.47,
+          "unit_effective_price": 2.15,
+          "discount_pct_off_msrp": 42,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
