@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:13:45.557073+00:00",
+  "generated_at": "2026-12-22T00:02:32.957449+00:00",
   "missions": [
     {
       "id": 1,
@@ -213,7 +213,7 @@
           "amazon_query": "304+stainless+steel+rice+washing+bowl+strainer+colander+basin+set",
           "msrp": 21.98,
           "avg_90d_price": 0.0,
-          "current_price": 21.98,
+          "current_price": 33.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 18.0,
           "all_time_low": 0.0,
@@ -225,14 +225,14 @@
           "unit_name": "piece",
           "unit_quantity": 2.0,
           "price_history": [
-            21.98
+            33.99
           ],
           "scout_notes": "Laser-drilled 1.5mm side-drain perforations retain short/medium grain rice while draining starchy water rapidly; dishwasher safe without rusting.",
-          "effective_price": 21.98,
-          "unit_effective_price": 10.99,
-          "discount_pct_off_msrp": 0,
-          "deal_grade_code": "WAIT",
-          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
+          "effective_price": 33.99,
+          "unit_effective_price": 17.0,
+          "discount_pct_off_msrp": -55,
+          "deal_grade_code": "TRAP",
+          "deal_grade_label": "\u26a0\ufe0f SCALPER / TRAP \u2014 DO NOT BUY",
           "is_below_strike": false,
           "amazon_url": "https://www.amazon.com/dp/B0H4QL9G8M?psc=1",
           "product_url": "https://www.amazon.com/dp/B0H4QL9G8M?psc=1",
@@ -1463,7 +1463,7 @@
           "amazon_query": "Charmin+Ultra+Soft+24+Mega+XL+Rolls",
           "msrp": 41.8,
           "avg_90d_price": 0.0,
-          "current_price": 41.8,
+          "current_price": 35.58,
           "clip_coupon_amount": 0.0,
           "strike_price": 24.5,
           "all_time_low": 0.0,
@@ -1477,12 +1477,12 @@
           "price_history": [
             39.72,
             32.5,
-            35.53
+            30.24
           ],
           "scout_notes": "P&G stock-up eligible; target <$0.20 per 100 sheets after 15% S&S.",
-          "effective_price": 35.53,
-          "unit_effective_price": 1.48,
-          "discount_pct_off_msrp": 15,
+          "effective_price": 30.24,
+          "unit_effective_price": 1.26,
+          "discount_pct_off_msrp": 28,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
