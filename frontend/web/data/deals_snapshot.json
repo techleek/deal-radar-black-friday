@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:38:17.689229+00:00",
+  "generated_at": "2026-12-25T13:02:51.013496+00:00",
   "missions": [
     {
       "id": 1,
@@ -1692,7 +1692,7 @@
           "amazon_query": "Glad+ForceFlexPlus+13+Gallon+110+Count",
           "msrp": 20.85,
           "avg_90d_price": 0.0,
-          "current_price": 19.79,
+          "current_price": 15.83,
           "clip_coupon_amount": 0.0,
           "strike_price": 14.5,
           "all_time_low": 0.0,
@@ -1711,15 +1711,15 @@
             19.97,
             18.5,
             28.99,
-            16.82
+            13.46
           ],
           "scout_notes": "5th item in the box\u2014locks in the full 15% Subscribe & Save discount across all items.",
-          "effective_price": 16.82,
-          "unit_effective_price": 0.15,
-          "discount_pct_off_msrp": 19,
-          "deal_grade_code": "WAIT",
-          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
-          "is_below_strike": false,
+          "effective_price": 13.46,
+          "unit_effective_price": 0.12,
+          "discount_pct_off_msrp": 35,
+          "deal_grade_code": "STRIKE",
+          "deal_grade_label": "\u2705 AT STRIKE TARGET (-35%)",
+          "is_below_strike": true,
           "amazon_url": "https://www.amazon.com/dp/B00ASBOT2Q?psc=1",
           "product_url": "https://www.amazon.com/dp/B00ASBOT2Q?psc=1",
           "site_name": "Amazon",
@@ -1948,7 +1948,7 @@
           "amazon_query": "Ticket+to+Ride+Board+Game",
           "msrp": 49.99,
           "avg_90d_price": 0.0,
-          "current_price": 31.99,
+          "current_price": 39.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 26.99,
           "all_time_low": 0.0,
@@ -1971,12 +1971,12 @@
             37.49,
             29.99,
             37.49,
-            31.99
+            39.99
           ],
           "scout_notes": "Gold-standard family game for 8yo+. Pairs with Cascadia & GraviTrax in the $24\u2013$26 3-for-2 sweet spot.",
-          "effective_price": 31.99,
-          "unit_effective_price": 31.99,
-          "discount_pct_off_msrp": 36,
+          "effective_price": 39.99,
+          "unit_effective_price": 39.99,
+          "discount_pct_off_msrp": 20,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
@@ -2352,14 +2352,24 @@
   ],
   "alerts": [
     {
-      "id": 1,
+      "id": 2,
       "option_id": 20,
       "option_title": "ThinkFun Gravity Maze Falling Marble Logic Maze Game (60 Challenges, Ages 8+)",
       "effective_price": 17.99,
       "strike_price": 19.5,
       "channel": "local_inbox",
       "status": "logged_locally",
-      "created_at": "2026-12-25T04:38:17.674421+00:00"
+      "created_at": "2026-12-25T13:02:51.005176+00:00"
+    },
+    {
+      "id": 1,
+      "option_id": 16,
+      "option_title": "Glad ForceFlexPlus 13-Gallon Tall Kitchen Drawstring Trash Bags (110 Count)",
+      "effective_price": 13.46,
+      "strike_price": 14.5,
+      "channel": "local_inbox",
+      "status": "logged_locally",
+      "created_at": "2026-12-25T13:02:43.875328+00:00"
     }
   ],
   "image_map": {
