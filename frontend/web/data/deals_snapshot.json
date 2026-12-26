@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:35:09.145113+00:00",
+  "generated_at": "2026-12-26T12:26:15.476818+00:00",
   "missions": [
     {
       "id": 1,
@@ -925,7 +925,7 @@
           "amazon_query": "Dyson+V8+Cordless+Vacuum",
           "msrp": 399.99,
           "avg_90d_price": 0.0,
-          "current_price": 401.58,
+          "current_price": 386.99,
           "clip_coupon_amount": 0.0,
           "strike_price": 299.0,
           "all_time_low": 299.0,
@@ -947,12 +947,12 @@
             299.99,
             270.0,
             349.0,
-            401.58
+            386.99
           ],
           "scout_notes": "The V8 powerhead IS the Car+Boat handheld unit\u2014detaching the wand takes 1 click, and you get the full floor Motorbar head & wall dock for $69 more.",
-          "effective_price": 401.58,
-          "unit_effective_price": 10.04,
-          "discount_pct_off_msrp": 0,
+          "effective_price": 386.99,
+          "unit_effective_price": 9.67,
+          "discount_pct_off_msrp": 3,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
@@ -1362,7 +1362,7 @@
           "msrp": 58.99,
           "avg_90d_price": 0.0,
           "current_price": 43.49,
-          "clip_coupon_amount": 2.5,
+          "clip_coupon_amount": 0.0,
           "strike_price": 28.0,
           "all_time_low": 0.0,
           "sns_eligible": true,
@@ -1374,12 +1374,12 @@
           "unit_quantity": 16.0,
           "price_history": [
             35.99,
-            34.47
+            36.97
           ],
           "scout_notes": "Counts $36.49 toward the $100 P&G threshold before coupon/S&S deductions.",
-          "effective_price": 34.47,
-          "unit_effective_price": 2.15,
-          "discount_pct_off_msrp": 42,
+          "effective_price": 36.97,
+          "unit_effective_price": 2.31,
+          "discount_pct_off_msrp": 37,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
@@ -1464,7 +1464,7 @@
           "msrp": 41.8,
           "avg_90d_price": 0.0,
           "current_price": 35.58,
-          "clip_coupon_amount": 0.0,
+          "clip_coupon_amount": 2.0,
           "strike_price": 24.5,
           "all_time_low": 0.0,
           "sns_eligible": true,
@@ -1477,12 +1477,12 @@
           "price_history": [
             39.72,
             32.5,
-            30.24
+            28.24
           ],
           "scout_notes": "P&G stock-up eligible; target <$0.20 per 100 sheets after 15% S&S.",
-          "effective_price": 30.24,
-          "unit_effective_price": 1.26,
-          "discount_pct_off_msrp": 28,
+          "effective_price": 28.24,
+          "unit_effective_price": 1.18,
+          "discount_pct_off_msrp": 32,
           "deal_grade_code": "WAIT",
           "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
           "is_below_strike": false,
@@ -1692,7 +1692,7 @@
           "amazon_query": "Glad+ForceFlexPlus+13+Gallon+110+Count",
           "msrp": 20.85,
           "avg_90d_price": 0.0,
-          "current_price": 19.59,
+          "current_price": 15.83,
           "clip_coupon_amount": 0.0,
           "strike_price": 14.5,
           "all_time_low": 0.0,
@@ -1711,15 +1711,15 @@
             19.97,
             18.5,
             28.99,
-            16.65
+            13.46
           ],
           "scout_notes": "5th item in the box\u2014locks in the full 15% Subscribe & Save discount across all items.",
-          "effective_price": 16.65,
-          "unit_effective_price": 0.15,
-          "discount_pct_off_msrp": 20,
-          "deal_grade_code": "WAIT",
-          "deal_grade_label": "\u26a0\ufe0f ABOVE STRIKE (Wait for Next Wave)",
-          "is_below_strike": false,
+          "effective_price": 13.46,
+          "unit_effective_price": 0.12,
+          "discount_pct_off_msrp": 35,
+          "deal_grade_code": "STRIKE",
+          "deal_grade_label": "\u2705 AT STRIKE TARGET (-35%)",
+          "is_below_strike": true,
           "amazon_url": "https://www.amazon.com/dp/B00ASBOT2Q?psc=1",
           "product_url": "https://www.amazon.com/dp/B00ASBOT2Q?psc=1",
           "site_name": "Amazon",
@@ -2352,14 +2352,24 @@
   ],
   "alerts": [
     {
-      "id": 1,
+      "id": 2,
       "option_id": 20,
       "option_title": "ThinkFun Gravity Maze Falling Marble Logic Maze Game (60 Challenges, Ages 8+)",
       "effective_price": 17.99,
       "strike_price": 19.5,
       "channel": "local_inbox",
       "status": "logged_locally",
-      "created_at": "2026-12-26T04:35:09.133499+00:00"
+      "created_at": "2026-12-26T12:26:15.462414+00:00"
+    },
+    {
+      "id": 1,
+      "option_id": 16,
+      "option_title": "Glad ForceFlexPlus 13-Gallon Tall Kitchen Drawstring Trash Bags (110 Count)",
+      "effective_price": 13.46,
+      "strike_price": 14.5,
+      "channel": "local_inbox",
+      "status": "logged_locally",
+      "created_at": "2026-12-26T12:26:08.418479+00:00"
     }
   ],
   "image_map": {
